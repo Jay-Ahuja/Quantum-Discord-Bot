@@ -76,7 +76,7 @@ async def stats(ctx, name):
 
 
 
-
+# HI THER
 # @client.command()
 # async def guild(ctx, name : str):
 #     player = GetPlayerData(name)
