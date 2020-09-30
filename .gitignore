@@ -135,3 +135,7 @@ gitignorethis.json
 .vscode/
 
 # yes
+/.vscode
+/venv
+/gitignorethis.json
+/cogs/__pycache__
