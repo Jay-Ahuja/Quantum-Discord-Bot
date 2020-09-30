@@ -130,11 +130,8 @@ dmypy.json
 
 # the token
 gitignorethis.json
-<<<<<<< HEAD
 
 # vs code
-.vscode
+.vscode/
 
 # yes
-=======
->>>>>>> 1b48ae81b2e530d993320f30177463736da94e75
