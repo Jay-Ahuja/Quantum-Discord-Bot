@@ -139,3 +139,4 @@ gitignorethis.json
 /venv
 /gitignorethis.json
 /cogs/__pycache__
+/cogs/redditinfo.json
