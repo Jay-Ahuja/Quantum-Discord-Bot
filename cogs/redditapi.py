@@ -46,6 +46,7 @@ class Reddit(commands.Cog):
         embed.set_image(url = url)
         await ctx.send(embed=embed)
         print("meme sent")
+        all_subs.clear()
 
     @commands.command(aliases=['showerthought','showerthoughts'])
     async def shth(self,ctx):
@@ -63,6 +64,7 @@ class Reddit(commands.Cog):
         embed = discord.Embed(title=name)
         await ctx.send(embed=embed)
         print("shth sent")
+        all_subs.clear()
 
     @commands.command()
     async def cursedimg(self,ctx):
@@ -82,7 +84,7 @@ class Reddit(commands.Cog):
         embed.set_image(url = url)
         await ctx.send(embed=embed)
         print("cursed img sent")
-
+        all_subs.clear()
     @commands.command()
     async def blessedimg(self,ctx):
         subreddit = reddit.subreddit('blessed_images')
@@ -101,7 +103,7 @@ class Reddit(commands.Cog):
         embed.set_image(url = url)
         await ctx.send(embed=embed)
         print("blessed img sent")
-
+        all_subs.clear()
     @commands.command()
     async def blursedimg(self,ctx):
         subreddit = reddit.subreddit('blursedimages')
@@ -120,7 +122,7 @@ class Reddit(commands.Cog):
         embed.set_image(url = url)
         await ctx.send(embed=embed)
         print("blursed img sent")
-
+        all_subs.clear()
     @commands.command()
     async def okbr(self,ctx):
         subreddit = reddit.subreddit('okbuddyretard')
@@ -139,7 +141,7 @@ class Reddit(commands.Cog):
         embed.set_image(url=url)
         await ctx.send(embed=embed)
         print("okbr sub sent")
-
+        all_subs.clear()
     
 
 
