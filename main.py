@@ -6,6 +6,9 @@ import discord
 from discord.ext import commands, tasks
 import sys
 import time
+
+from hypixelapi import hypixelapi
+hypixelapi = hypixelapi.HypixelAPI('e7e39236-d544-4c3b-b43c-7ba21a353bab')
 client = commands.Bot(command_prefix = '/')
 client.remove_command('help')
 # Returns a players Hypixel Stats
@@ -56,12 +59,10 @@ async def stats(ctx, name):
             return "Online"
 
 
-    name = name.title()
     embed = discord.Embed(
         title = f"{name}'s stats",
         description = f"Here are {name}'s stats:\nhttps://plancke.io/hypixel/player/stats/{name}",
         color = discord.Color.blue()
-
     )
 
     embed.set_thumbnail(url = f'https://minotar.net/helm/{name}/100.png')
@@ -71,11 +72,12 @@ async def stats(ctx, name):
     await ctx.send(embed=embed)
 
 
-
-
-
-
-
+@client.command()
+async def skin(ctx, username : str):
+    emb = discord.Embed(name = f"{username}'s Skin", color = discord.Color.blue())
+    emb.set_image(url = f'https://minotar.net/body/{username}/100.png')
+    emb.add_field(name = "Download Skin", value = f'https://minotar.net/download/{username}')
+    await ctx.send(embed=emb)
 # HI THER
 # @client.command()
 # async def guild(ctx, name : str):
@@ -96,8 +98,17 @@ async def stats(ctx, name):
 #             print(member["uuid"])
 
     
+@client.command()
+async def hypixel(ctx):
+    emb = discord.Embed(
+        name = "Hypixel Info",
+        color = discord.Color.blue()
+    )
 
+    emb.add_field(name = "Player Count", value = hypixelapi.get_player_count(), inline = True)
+    emb.add_field(name = "More coming soon", value = 'yeS')
 
+    await ctx.send(embed=emb)
 
 
 

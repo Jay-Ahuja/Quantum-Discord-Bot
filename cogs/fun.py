@@ -247,5 +247,12 @@ class Fun(commands.Cog):
 
         await ctx.send(random.choice(responses))
 
+@commands.command()
+async def koshal(aliases = ["kbad","kosh"]):
+    emb = discord.Embed(title = "OmG Koshlal! BafADDAad!!", description = "KOshal Stink badDDD!!1!1!", color = discord.Color.teal())
+    emb.set_image(url = 'https://cdn.discordapp.com/attachments/743660830922375308/757614777861144646/image0.png')
+    await ctx.send(embe=emb)
+    print("Bot has successfully shamed Koshal")
+
 def setup(client):
     client.add_cog(Fun(client))

@@ -140,3 +140,4 @@ gitignorethis.json
 /gitignorethis.json
 /cogs/__pycache__
 /cogs/redditinfo.json
+/test.py
